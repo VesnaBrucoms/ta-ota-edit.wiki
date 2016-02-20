@@ -72,3 +72,13 @@ An example .ota file for a multiplayer map:
 			}
 		}
 	}
+
+| Element | Description | Data Type |
+| --- | --- | --- |
+| missionname | The mission name. | string |
+| missiondescription | A short description used when selecting the map in skirmish. | string |
+| planet | Determines the rotating image used in the mission briefing. | string |
+| brief | The name of the .txt file that contains the text that is displayed in the mission brief. | string |
+| tidalstrength | Determines how much energy tidal generators produce. | int |
+| solarstrength | Determines how much energy solar panels produce. | int |
+| lavaworld | Is the water impassable? | bool |
