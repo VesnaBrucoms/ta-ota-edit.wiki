@@ -1,4 +1,4 @@
-An example .ota file:
+An example .ota file for a multiplayer map:
 
     [GlobalHeader]
 	{
