@@ -80,6 +80,7 @@ A description of the properties in the order they appear:
 | missionname | The mission name. |
 | missiondescription | A short description used when selecting the map in skirmish. |
 | planet | Determines the rotating image used in the mission briefing. |
+| missionhint
 | brief | The name of the .txt file that contains the text that is displayed in the mission brief. |
 | narration | The name of the sound file that will be played during the mission brief. |
 | glamour | The image displayed on screen after the completion of the mission. Uses the .pcx file format. |
@@ -100,5 +101,6 @@ A description of the properties in the order they appear:
 | memory | The recommended system RAM to play the map. Only used when selecting the map in skirmish. |
 | useonlyunits | The name of the .tdf file that determines the units you a limited to using. |
 | DestroyAllUnits
+| CommanderKilled | A value of 1 indicates that the mission is won when the enemy commander is killed. |
 | AllUnitsKilled | A value of 1 indicates that the mission is won when all enemy units are killed. |
 | SCHEMACOUNT | The number of schemas in the file. Will only be 1-4.
