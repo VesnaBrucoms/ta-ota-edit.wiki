@@ -75,32 +75,32 @@ An example .ota file for a multiplayer map:
 
 A description of the properties in the order they appear:
 
-| Property | Description |
-| --- | --- |
-| missionname | The mission name. |
-| missiondescription | A short description used when selecting the map in skirmish. |
-| planet | Determines the rotating image used in the mission briefing. |
+| Property | Description | Usage
+| --- | --- | --- |
+| missionname | The mission name. | Skirmishes |
+| missiondescription | A short description used when selecting the map in skirmish. | Skirmishes |
+| planet | Determines the rotating image used in the mission briefing. | Campaigns |
 | missionhint
-| brief | The name of the .txt file that contains the text that is displayed in the mission brief. |
-| narration | The name of the sound file that will be played during the mission brief. |
-| glamour | The image displayed on screen after the completion of the mission. Uses the .pcx file format. |
+| brief | The name of the .txt file that contains the text that is displayed in the mission brief. | Campaigns |
+| narration | The name of the sound file that will be played during the mission brief. | Campaigns |
+| glamour | The image displayed on screen after the completion of the mission. Uses the .pcx file format. | Campaigns |
 | lineofsight | Whether normal fog of war rules apply (value of 1), or not (value of 0). |
 | mapping | Whether the normal sight rules apply (value of 1); i.e. you can't see the enemy unit if you don't know it's there. |
-| tidalstrength | Determines how much energy tidal generators produce. |
-| solarstrength | Determines how much energy solar generators produce. |
-| lavaworld | Is the water impassable? |
+| tidalstrength | Determines how much energy tidal generators produce. | Skirmishes and Campaigns
+| solarstrength | Determines how much energy solar generators produce. | Skirmishes and Campaigns
+| lavaworld | Is the water impassable? | Skirmishes and Campaigns
 | killmul
 | timemul
-| minwindspeed | Helps determine the lowest amount of energy produce by wind generators. |
-| maxwindspeed | Helps determine the highest amount of energy produce by wind generators. |
-| gravity | Determines the strength of the map's gravity. Mostly affects projectiles. |
-| waterdoesdamage | Will the water gradually damage units touching it? |
-| waterdamage | How much the water will damage units touching it. |
-| numplayers | The different number of players the map can support. Only used when selecting the map in skirmish. |
-| size | How big the map is in 512px^2. Only used when selecting the map in skirmish. |
-| memory | The recommended system RAM to play the map. Only used when selecting the map in skirmish. |
+| minwindspeed | Helps determine the lowest amount of energy produce by wind generators. | Skirmishes and Campaigns
+| maxwindspeed | Helps determine the highest amount of energy produce by wind generators. | Skirmishes and Campaigns
+| gravity | Determines the strength of the map's gravity. Mostly affects projectiles. | Skirmishes and Campaigns
+| waterdoesdamage | Will the water gradually damage units touching it? | Skirmishes and Campaigns
+| waterdamage | How much the water will damage units touching it. | Skirmishes and Campaigns
+| numplayers | The different number of players the map can support. Only used when selecting the map in skirmish. | Skirmishes
+| size | How big the map is in 512px^2. Only used when selecting the map in skirmish. | Skirmishes
+| memory | The recommended system RAM to play the map. Only used when selecting the map in skirmish. | Skirmishes
 | useonlyunits | The name of the .tdf file that determines the units you a limited to using. |
 | DestroyAllUnits
 | CommanderKilled | A value of 1 indicates that the mission is won when the enemy commander is killed. |
 | AllUnitsKilled | A value of 1 indicates that the mission is won when all enemy units are killed. |
-| SCHEMACOUNT | The number of schemas in the file. Will only be 1-4.
+| SCHEMACOUNT | The number of schemas in the file. Will only be 1-4. | Internal
