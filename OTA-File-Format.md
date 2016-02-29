@@ -75,7 +75,7 @@ An example .ota file for a multiplayer map:
 
 A description of the properties in the order they appear:
 
-| Property | Description | Usage
+| Property | Description | Useful for
 | --- | --- | --- |
 | missionname | The mission name. | Skirmishes |
 | missiondescription | A short description used when selecting the map in skirmish. | Skirmishes |
