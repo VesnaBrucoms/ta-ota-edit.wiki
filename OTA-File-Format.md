@@ -77,7 +77,7 @@ A description of the properties in the order they appear:
 
 | Property | Description | Useful for
 | --- | --- | --- |
-| missionname | The mission name. | Skirmishes |
+| missionname | The mission name. | Skirmishes and Campaigns |
 | missiondescription | A short description used when selecting the map in skirmish. | Skirmishes |
 | planet | Determines the rotating image used in the mission briefing. | Campaigns |
 | missionhint
@@ -99,8 +99,14 @@ A description of the properties in the order they appear:
 | numplayers | The different number of players the map can support. Only used when selecting the map in skirmish. | Skirmishes
 | size | How big the map is in 512px^2. Only used when selecting the map in skirmish. | Skirmishes
 | memory | The recommended system RAM to play the map. Only used when selecting the map in skirmish. | Skirmishes
-| useonlyunits | The name of the .tdf file that determines the units you a limited to using. |
-| DestroyAllUnits
-| CommanderKilled | A value of 1 indicates that the mission is won when the enemy commander is killed. |
-| AllUnitsKilled | A value of 1 indicates that the mission is won when all enemy units are killed. |
+| useonlyunits | The name of the .tdf file that determines the units you are limited to using. |
+| MoveUnitToRadius | **Victory condition.** Move units of a certain type (or any type) to radius located at X of size Y. | Campaigns
+| KillEnemyCommander | **Victory condition.** A value of 1 indicates that the mission is won when the enemy's commander is killed. | Campaigns
+| DestroyAllUnits | **Victory condition.** A value of 1 indicates that the mission is won when all enemy units are killed. | Campaigns
+| KillUnitType | **Victory condition.** Kill unit of type X, of quantity Y. | Campaigns
+| CaptureUnitType | **Victory condition.** Capture unit of type X. | Campaigns
+| BuildUnitType | **Victory condition.** Build unit of type X. | Campaigns
+| CommanderKilled |  **Defeat condition.** A value of 1 indicates that the mission is lost when the commander is killed. | Campaigns
+| AllUnitsKilled | **Defeat condition.** A value of 1 indicates that the mission is lost when all units are killed. | Campaigns
+| AllUnitsKilledOfType | **Defeat condition.** The name of the unit that, if killed, will cause defeat for the player. | Campaigns
 | SCHEMACOUNT | The number of schemas in the file. Will only be 1-4. | Internal
